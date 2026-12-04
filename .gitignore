@@ -1,0 +1,18 @@
+# Build folders
+build/
+build-*/
+cmake-build-*/
+out/
+
+# SDL3 trees made by libuarys/SDL3/SDL3_Libs_Buildscript.sh
+libuarys/SDL3/SDL3_Libuarys/
+
+# Editors and systems
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Temporary files of the atomic save
+*.canvas.tmp

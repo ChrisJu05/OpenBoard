@@ -1,0 +1,20 @@
+{
+	"nodes":[
+		{"id":"g1","type":"group","label":"Getting started","x":-460,"y":-300,"width":900,"height":560,"color":"6"},
+		{"id":"a1","type":"text","text":"# Welcome to OpenBoard\nAn infinite canvas for your ideas, in the spirit of **Obsidian Canvas**.\n\n- Double-click the canvas to add a card\n- Drag from the dots on a card's side to connect it\n- [ ] Try the shape tools below\n- [x] Open this file","x":-420,"y":-240,"width":400,"height":300},
+		{"id":"a2","type":"text","text":"## Plain text files\nEvery canvas is a `.canvas` file (JSON Canvas). Notes, positions and contents are stored as *plain text*.","x":40,"y":-240,"width":360,"height":200,"color":"4"},
+		{"id":"a3","type":"text","text":"> Tip: hold **Space** and drag to pan, **Ctrl + scroll** to zoom.","x":40,"y":20,"width":360,"height":110,"color":"2"},
+		{"id":"a4","type":"text","text":"### Shapes\nRectangles, circles and lines live next to your cards.","x":-420,"y":110,"width":400,"height":120},
+		{"id":"b1","type":"text","text":"Ideas ==worth== keeping\n1. First\n2. Second\n\n---\n```\ncode block\n```","x":560,"y":-240,"width":300,"height":300,"color":"1"}
+	],
+	"edges":[
+		{"id":"e1","fromNode":"a1","fromSide":"right","toNode":"a2","toSide":"left"},
+		{"id":"e2","fromNode":"a2","fromSide":"bottom","toNode":"a3","toSide":"top","label":"see also","color":"5"},
+		{"id":"e3","fromNode":"a2","fromSide":"right","toNode":"b1","toSide":"left"}
+	],
+	"shapes":[
+		{"id":"s1","type":"rect","x":560,"y":100,"width":180,"height":120,"color":"3","fill":true,"strokeWidth":2,"z":7},
+		{"id":"s2","type":"ellipse","x":780,"y":100,"width":120,"height":120,"color":"5","strokeWidth":3,"z":8},
+		{"id":"s3","type":"line","x1":560,"y1":260,"x2":900,"y2":260,"endArrow":true,"strokeWidth":2,"z":9}
+	]
+}
